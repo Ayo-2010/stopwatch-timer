@@ -2,6 +2,14 @@
 
 A stopwatch and countdown timer in one place.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Stopwatch with lap splits, fastest and slowest flagged
